@@ -23,6 +23,51 @@ import lombok.Data;
 @Entity
 @Table(name = "users")
 public class User {
+	public String getImageUrl() {
+		return imageUrl;
+	}
+
+
+
+	public void setImageUrl(String imageUrl) {
+		this.imageUrl = imageUrl;
+	}
+
+
+
+	public boolean isPrime() {
+		return prime;
+	}
+
+
+
+	public void setPrime(boolean prime) {
+		this.prime = prime;
+	}
+
+
+
+	public List<User> getFollowers() {
+		return followers;
+	}
+
+
+
+	public void setFollowers(List<User> followers) {
+		this.followers = followers;
+	}
+
+
+
+	public List<User> getFollowing() {
+		return following;
+	}
+
+
+
+	public void setFollowing(List<User> following) {
+		this.following = following;
+	}
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private int id;
